@@ -1,7 +1,7 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>원본 vs v15 비교 · 알로키친 디톡스 7종 상세페이지</title>
 <style>*{margin:0;padding:0;box-sizing:border-box}body{background:#E9E3D7;color:#1B1B1B;font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
 .top{background:#211F1B;color:#E9E3D7;padding:16px 18px;text-align:center}.top h1{font-size:18px;font-weight:900;letter-spacing:-.03em}.top p{font-size:12px;color:#A9A193;margin-top:4px}
-.dual{display:flex;justify-content:center;gap:18px;padding:16px 10px 10px}
+.dual{display:flex;justify-content:safe center;gap:18px;padding:16px 10px 10px}
 .col{flex:0 0 auto}.lab{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:800;margin:0 4px 6px}.lab small{font-weight:500;color:#6E685E;font-size:11.5px}
 .lab.o b{color:#C4553A}.lab.n b{color:#3E7A2F}
 .fr{width:430px;height:calc(100vh - 150px);min-height:520px;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 0 0 6px #211F1B,0 24px 50px -24px rgba(0,0,0,.45)}
@@ -14,10 +14,13 @@
 .row .cut{color:#9A948A;font-weight:700}
 .sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:900px;margin:18px auto 0;padding:0 14px}.sum div{background:#fff;border-radius:16px;padding:14px;text-align:center}.sum b{display:block;font-size:22px;font-weight:900}.sum span{font-size:11.5px;color:#5F5A52}
 @media (max-width:920px){.dual{gap:8px;padding:12px 6px;--z:.45}.fr{width:calc(430px * var(--z));height:70vh;box-shadow:0 0 0 3px #211F1B;border-radius:14px}.fr iframe{width:430px;height:calc(70vh / var(--z));transform:scale(var(--z));transform-origin:0 0}.lab{font-size:12px}.lab small{display:none}.row{grid-template-columns:1fr}.row>div:first-child{border-right:0;border-bottom:1px solid #EFE3DA}.sum b{font-size:16px}}
+@media (max-width:419px){.dual{--z:.39}}
+@media (max-width:360px){.dual{--z:.36}}
 @media (min-width:600px) and (max-width:920px){.dual{--z:.62}}
+@media (max-width:600px){.sum{gap:6px}.sum div{padding:12px 6px}.sum b{font-size:15px}.sum span{font-size:10.5px}}
 </style></head><body>
 <div class="top"><h1>원본 상세페이지 vs 리뉴얼 시안 v15</h1><p>알로키친 디톡스 버라이어티 7종 세트 · 두 화면을 각각 스크롤해서 비교하세요 · 작성 윤채은</p></div>
-<div class="sum"><div><b>34장</b><span>원본 상세 이미지</span></div><div><b>약 40,800px → 29,500px</b><span>폰 화면 기준 길이</span></div><div><b>2 → 7가지</b><span>자세히 설명된 맛</span></div></div>
+<div class="sum"><div><b>34장</b><span>원본 상세 이미지</span></div><div><b>40,800 → 29,500</b><span>폰 화면 기준 길이(px)</span></div><div><b>2 → 7가지</b><span>자세히 설명된 맛</span></div></div>
 <div class="dual">
  <div class="col"><p class="lab o"><b>원본</b><small>공식몰 상품 112번</small></p><div class="fr"><iframe name="L" src="orig.html" title="원본 상세페이지"></iframe></div></div>
  <div class="col"><p class="lab n"><b>리뉴얼 v15</b><small>스크롤형 시안</small></p><div class="fr"><iframe name="R" src="v15.html" title="리뉴얼 시안 v15"></iframe></div></div>
