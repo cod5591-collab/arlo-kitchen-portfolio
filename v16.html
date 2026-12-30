@@ -506,6 +506,86 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
 .ft2{margin-top:14px;background:#F3F7EE;border-left:4px solid #5A9E4B;border-radius:0 12px 12px 0;padding:12px 14px;font-size:13px;color:var(--sub);line-height:1.65}
 .ft2 b{color:var(--ink)}
 @media (min-width:521px){.cmpw{overflow:visible}}
+
+/* AMOUNT v17 */
+.am2-pick{display:grid;grid-template-columns:1.15fr 1fr;gap:10px;margin-top:22px}
+.am2-pick>div{border-radius:22px;padding:18px 16px 16px;position:relative}
+.am2-pick .tp{background:var(--dark);color:#fff}
+.am2-pick .ml{background:var(--iv);border:1.5px solid var(--line)}
+.am2-pick .bd{position:absolute;top:-9px;left:14px;background:var(--lime);color:var(--ink);font-size:11.5px;font-weight:900;border-radius:99px;padding:2px 9px}
+.am2-pick small{display:block;font-size:12.5px;font-weight:800;opacity:.75}
+.am2-pick b{display:block;font-size:34px;font-weight:900;letter-spacing:-.04em;line-height:1.1;margin-top:6px}
+.am2-pick .tp b{color:var(--lime)}.am2-pick .ml b{color:#2F7A3A;font-size:24px;margin-top:10px}
+.am2-pick b em{font-style:normal;font-size:15px;font-weight:800;margin-left:2px}
+.am2-pick p{margin-top:8px;font-size:12.5px;line-height:1.55;opacity:.85}
+.am2-card{margin-top:14px;background:var(--iv);border-radius:20px;padding:20px}
+.am2-card h3{font-size:18px}
+.am2-card h3 span{display:inline-block;font-size:11.5px;font-weight:800;background:var(--sand);color:var(--sub);border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:3px}
+.am2-card>p{margin-top:6px;font-size:14px;color:var(--sub);line-height:1.7}
+.am2-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px;align-items:end}
+.am2-steps div{text-align:center;font-size:13px;font-weight:800}
+.am2-steps i{display:block;height:58px;border-radius:10px;background:linear-gradient(to top,#5A9E4B var(--h),#EEF4E8 var(--h));margin-bottom:6px}
+.am2-steps small{display:block;font-size:11px;font-weight:600;color:var(--mute)}
+.am2-rule{display:flex;align-items:center;gap:12px;margin-top:12px;background:#EAF3E3;border-radius:14px;padding:12px 14px}
+.am2-rule b{font-size:19px;font-weight:900;color:#2F7A3A;white-space:nowrap}
+.am2-rule span{font-size:12.5px;color:var(--sub);line-height:1.5}
+.am2-tb{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.am2-tb th{font-size:12px;color:var(--mute);font-weight:700;text-align:center;padding:6px 4px;border-bottom:2px solid var(--ink)}
+.am2-tb td{text-align:center;padding:10px 4px;border-bottom:1px solid var(--line)}
+.am2-tb td:first-child{font-weight:800;text-align:left;padding-left:6px}
+.am2-tb td b{font-size:17px;font-weight:900;color:#2F7A3A}
+.am2-tb tr.ex td{background:#F7FAF3}
+.am2-tb small{display:block;font-size:10.5px;color:var(--mute);font-weight:500}
+.am2-card ul{margin-top:10px;padding-left:16px;font-size:12.5px;color:var(--sub);line-height:1.65}
+.am2-kcal{margin-top:14px;background:var(--sand);border-radius:20px;padding:18px 18px 16px}
+.am2-kcal h3{font-size:16.5px}
+.am2-kcal .ex{margin-top:10px;background:var(--iv);border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.6}
+.am2-kcal .ex b{color:#2F7A3A}
+.am2-kcal .f{margin-top:10px;font-size:12.5px;color:var(--sub)}
+.am2-kcal .two2{display:grid;grid-template-columns:1fr 1.3fr;gap:12px;margin-top:8px}
+.am2-kcal table{width:100%;border-collapse:collapse;font-size:12px}
+.am2-kcal th{text-align:left;font-size:11px;color:var(--mute);padding:5px 4px;border-bottom:1px solid #D8D1C4}
+.am2-kcal td{padding:5px 4px;border-bottom:1px solid #E4DDD0}
+@media (max-width:380px){.am2-pick b{font-size:30px}.am2-pick .ml b{font-size:21px}}
+.am2-kcal summary{list-style:none;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.am2-kcal summary::-webkit-details-marker{display:none}
+.am2-kcal .tg{font-size:12px;font-weight:800;color:var(--sub);background:var(--iv);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.am2-kcal[open] .tg{display:none}
+
+/* v17: diet check, flavor pick, meal line chart */
+.dck{margin-top:20px;background:var(--iv);border-radius:22px;padding:10px 16px 16px}
+.dck label{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center;padding:13px 2px;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}
+.dck input{position:absolute;opacity:0;pointer-events:none}
+.dck i{width:24px;height:24px;border-radius:7px;border:2px solid #C9C2B5;display:flex;align-items:center;justify-content:center}
+.dck input:checked+i{background:#5A9E4B;border-color:#5A9E4B}
+.dck input:checked+i::after{content:"✓";color:#fff;font-style:normal;font-weight:900;font-size:14px}
+.dck input:focus-visible+i{outline:2px solid #5A9E4B;outline-offset:2px}
+.dck .res{margin-top:14px;background:#EAF3E3;border-radius:16px;padding:16px;text-align:center}
+.dck .res small{display:block;font-size:12.5px;color:var(--sub);font-weight:700}
+.dck .res b{display:block;font-size:20px;font-weight:900;color:#2F7A3A;margin-top:3px;letter-spacing:-.03em}
+.dck .res p{margin-top:6px;font-size:13.5px;color:var(--sub);line-height:1.6}
+.dck:has(input:checked) .res{background:var(--dark)}
+.dck:has(input:checked) .res b{color:var(--lime)}
+.dck:has(input:checked) .res small,.dck:has(input:checked) .res p{color:#E6E0D5}
+.fpk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.fpk div{background:var(--iv);border-radius:16px;padding:14px;border-top:4px solid var(--c)}
+.fpk small{display:block;font-size:12px;color:var(--sub);font-weight:700}
+.fpk b{display:block;font-size:17px;font-weight:900;margin-top:4px;letter-spacing:-.03em}
+.fpk p{margin-top:6px;font-size:12px;color:var(--sub);line-height:1.5}
+.mlr{margin-top:14px;background:var(--iv);border-radius:22px;padding:20px}
+.mlr h3{font-size:19px}
+.mlr .s{margin-top:4px;font-size:12px;color:var(--mute);line-height:1.55}
+.mlr .mt{margin-top:14px}
+.mlr .mt>b{font-size:13.5px;font-weight:900;color:#2F7A3A}
+.mlr table{width:100%;border-collapse:collapse;margin-top:6px;font-size:12.5px;text-align:center;table-layout:fixed}
+.mlr th{font-size:11.5px;font-weight:800;padding:6px 1px;background:var(--sand);word-break:keep-all;line-height:1.3}
+.mlr td{padding:6px 1px;border-bottom:1px solid var(--line)}
+.mlr th:first-child,.mlr td:first-child{width:46px;color:var(--mute);font-size:11px;background:none}
+.mlr .sit{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:14px}
+.mlr .sit div{background:var(--sand);border-radius:12px;padding:10px 12px;font-size:13px;font-weight:800;line-height:1.45}
+.mlr .sit small{display:block;font-size:11.5px;color:var(--sub);font-weight:600}
+.mlr .sit .me{grid-column:1/-1;background:#EAF3E3;color:#2F7A3A}
+
 </style>
 </head>
 <body>
@@ -582,14 +662,22 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
 
 <!-- 04 NEEDS -->
 <section class="sec needs" id="needs">
- <span class="kick rv">For my pet</span>
- <h2 class="rv">이런 아이에게<br>추천합니다</h2>
- <div class="chk" style="margin-top:24px">
+ <span class="kick rv">Diet check</span>
+ <h2 class="rv">우리 아이 식단,<br>야채는 충분할까요?</h2>
+ <p class="lead rv">해당하는 곳을 눌러 체크해 보세요.</p>
+ <div class="dck rv">
+  <label><input type="checkbox"><i></i><span><b>건사료 위주</b>로 오래 먹어 왔어요</span></label>
+  <label><input type="checkbox"><i></i><span><b>간식</b>을 좋아해서 자주 먹어요</span></label>
+  <label><input type="checkbox"><i></i><span><b>고기 위주</b>로 생식·화식을 해요</span></label>
+  <label><input type="checkbox"><i></i><span>야채를 주면 <b>골라내고 안 먹어요</b></span></label>
+  <div class="res"><small>하나라도 해당된다면</small><b>야채는 따로 챙겨 주세요</b><p>여러 가지 야채과일을 갈아 굳힌 한 블럭,<br>밥 위에 올리면 끝이에요.</p></div>
+ </div>
+ <h3 class="rv" style="margin-top:44px;font-size:22px">이런 아이에게 추천해요</h3>
+ <div class="chk" style="margin-top:14px">
   <div class="rv"><i>✓</i><span><b>육류 알러지가 있는 아이</b><small>7가지 맛 모두 고기 0%예요</small></span></div>
   <div class="rv"><i>✓</i><span><b>기름진 음식이 부담스러운 아이</b><small>조지방 1.24~7.1%, 속 편한 저지방 토퍼</small></span></div>
   <div class="rv"><i>✓</i><span><b>건강 수치를 관리 중인 아이</b><small>고기 0% 야채 토핑이에요. 관리 중이라면 수의사와 상담 후 급여해 주세요</small></span></div>
   <div class="rv"><i>✓</i><span><b>체중 관리 중인 아이</b><small>한 블럭 11kcal, 간식 대신 야채 한 블럭</small></span></div>
-  <div class="rv"><i>✓</i><span><b>고기 위주로 먹는 아이</b><small>생식·화식에 부족하기 쉬운 야채를 하루 한 블럭으로</small></span></div>
   <div class="rv"><i>✓</i><span><b>몸에 좋은 간식을 찾는 보호자</b><small>잔류농약 38종 불검출 · 5가지 무첨가</small></span></div>
  </div>
  <p class="end2 rv">오직 야채과일로만 만든 디톡스베지<small>🥦 🥕 🥬 🍅</small></p>
@@ -698,6 +786,15 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
   </table>
  </div>
  <p class="note">단위: kcal · 조단백·조지방은 최소 함량. 제주 칼로리(*)는 포장 무게로 계산한 추정치예요.</p>
+ <h3 class="rv" style="margin-top:30px;font-size:20px">뭘 고를지 모르겠다면</h3>
+ <div class="fpk">
+  <div class="rv" style="--c:#3F7FE0"><small>지방을 줄이고 싶다면</small><b>덴티블루 · 제주</b><p>조지방 1.24% · 1.33%<br>7가지 중 가장 낮아요</p></div>
+  <div class="rv" style="--c:#5A9E4B"><small>칼로리를 줄이고 싶다면</small><b>옐로우 빼고 6가지</b><p>한 블럭 11~12kcal<br>옐로우만 22kcal예요</p></div>
+  <div class="rv" style="--c:#E9772E"><small>단백질을 더 챙기고 싶다면</small><b>제주 · 옐로우</b><p>조단백 10.32% · 10.0%<br>7가지 중 가장 높아요</p></div>
+  <div class="rv" style="--c:#D99A12"><small>든든하게 주고 싶다면</small><b>옐로우</b><p>한 블럭 22kcal<br>병아리콩·MCT오일이 들어가요</p></div>
+ </div>
+ <p class="note">알러지가 걱정된다면 아래 맛별 카드의 '알러지 확인' 칸을 먼저 봐 주세요.</p>
+
 </section>
 
 <!-- 09 FLAVORS -->
@@ -861,35 +958,44 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
  <div class="cau rv" style="margin-top:14px"><h3>방부제와 안정제가 들어가지 않았어요</h3><ul><li>퓨레로 만든 뒤에는 바로 급여해 주세요.</li></ul></div>
 </section>
 
-<!-- 14 AMOUNT -->
+<!-- 14 AMOUNT (v17 draft) -->
 <section class="sec am" id="am">
  <span class="kick rv">How much</span>
- <h2 class="rv">토핑은 하루 1블럭,<br>식사는 1kg당 한 끼 1블럭</h2>
- <p class="lead rv">어떻게 주느냐에 따라 양이 달라요. 디톡스는 <b>토핑</b>으로 주는 걸 추천해요.</p>
- <div class="one rv"><b>1<small>블럭 / 하루</small></b><p><strong>토핑으로 줄 때</strong><br>사료나 자연식 위에 하루 한 블럭. 브랜드가 권하는 기본 방법이에요.</p></div>
- <div class="adapt rv" style="margin-top:14px;background:var(--iv)">
-  <h3>처음이라면, 장내 적응기를 꼭 주세요</h3>
-  <p>기존에 먹던 사료에 섞어 분량을 <b>¼에서 점점 늘려</b> 주세요. 초기에는 일시적으로 변이 묽어지거나, 적응 과정에서 구토가 생길 수 있어요.</p>
-  <div class="steps"><div><i style="--h:25%"></i>¼</div><div><i style="--h:50%"></i>½</div><div><i style="--h:75%"></i>¾</div><div><i style="--h:100%"></i>목표량</div></div>
+ <h2 class="rv">우리 아이는<br>하루 몇 블럭 주면 될까요?</h2>
+ <p class="lead rv">토핑으로 주는지, 식사로 주는지에 따라 양이 달라요. 디톡스는 <b>토핑</b>으로 주는 걸 추천해요.</p>
+ <div class="am2-pick rv">
+  <div class="tp"><span class="bd">추천</span><small>사료·자연식 위에 토핑으로</small><b>하루 1블럭</b><p>한 블럭 11kcal<br>세트 하나로 105일<br>하루 1,038원</p></div>
+  <div class="ml"><small>식사(특별식)로</small><b>체중 1kg당<br>한 끼 1블럭</b><p>하루 2끼 기준 · 아래 표에서 우리 아이 찾기</p></div>
  </div>
- <div class="bt rv">
-  <h3>식사로 줄 때</h3>
-  <div class="big3"><b>1kg ▶ 1블럭</b><span>체중 1kg당 한 끼에 1블럭<br>하루 2끼 기준</span></div>
-  <table>
-   <tr><th>체중</th><th>1~2.5kg</th><th>2.5~5kg</th><th>5~7kg</th><th>7~10kg</th><th>11~20kg</th></tr>
-   <tr><td>하루</td><td class="g">2~5</td><td class="g">5~10</td><td class="g">10~14</td><td class="g">14~18</td><td class="g">20~36</td></tr>
+ <div class="am2-card rv">
+  <h3>처음엔 ¼블럭부터 <span>장내 적응기</span></h3>
+  <p>기존에 먹던 사료에 섞어 조금씩 늘려 주세요. 처음엔 일시적으로 변이 묽어지거나, 적응 과정에서 구토가 생길 수 있어요. 변 상태를 보며 천천히 올려 주세요.</p>
+  <div class="am2-steps"><div><i style="--h:25%"></i>¼블럭<small>시작</small></div><div><i style="--h:50%"></i>½블럭</div><div><i style="--h:75%"></i>¾블럭</div><div><i style="--h:100%"></i>1블럭<small>토핑 목표량</small></div></div>
+  <p style="font-size:12.5px;margin-top:10px">식사로 줄 때도 똑같이, 목표량의 ¼부터 시작해 주세요.</p>
+ </div>
+ <div class="am2-card rv">
+  <h3>식사로 줄 때 <span>하루 2끼 기준</span></h3>
+  <div class="am2-rule"><b>한 끼 = 체중(kg)만큼</b><span>5kg 아이라면 한 끼 5블럭,<br>하루 10블럭이에요.</span></div>
+  <table class="am2-tb">
+   <tr><th>체중</th><th>한 끼</th><th>하루</th></tr>
+   <tr><td>2kg</td><td>2블럭</td><td><b>4</b>블럭</td></tr>
+   <tr><td>3kg</td><td>3블럭</td><td><b>6</b>블럭</td></tr>
+   <tr class="ex"><td>5kg</td><td>5블럭</td><td><b>10</b>블럭</td></tr>
+   <tr><td>7kg</td><td>7블럭</td><td><b>14</b>블럭</td></tr>
+   <tr><td>9kg</td><td>9블럭</td><td><b>18</b>블럭</td></tr>
+   <tr><td>11~20kg<small>큰 아이는 체중당 양이 줄어요</small></td><td>10~18블럭</td><td><b>20~36</b>블럭</td></tr>
   </table>
-  <ul><li>단위: 블럭. 일반적인 급여량이니 활동량과 과체중 여부, 간식 양에 따라 조절해 주세요.</li><li>생후 3개월부터 급여할 수 있어요.</li><li>지병이 있거나 관리 중이면 아래 적정 칼로리를 계산해 급여해 주세요.</li><li>디톡스는 토핑·특별식으로 권해요. 식사로 줄 때는 육류가 들어간 자연식과 섞어 주세요 (브랜드 FAQ).</li></ul>
+  <ul><li>일반적인 급여량이에요. 활동량, 과체중 여부, 간식 양에 따라 조절해 주세요.</li><li>매일 주식으로 줄 때는 육류가 들어간 자연식과 섞어 주세요 (브랜드 FAQ).</li><li>생후 3개월부터 급여할 수 있어요.</li></ul>
  </div>
- <div class="calc2 rv">
-  <h3>적정 칼로리 계산법</h3>
-  <div class="f">하루 필요 칼로리 = RER × 활동지수</div><p style="margin-top:8px">RER은 쉬고 있을 때 몸에 필요한 기본 칼로리예요. 체중으로 RER을 찾고, 아이 상태에 맞는 숫자를 곱해 주세요.</p>
+ <details class="am2-kcal rv">
+  <summary><h3>더 정확히 맞추고 싶다면, 하루 칼로리</h3><span class="tg">펼치기</span></summary>
+  <div class="ex">예) <b>5kg · 중성화한 강아지</b><br>234.1(RER) × 1.6 ≈ 하루 <b>375kcal</b><br>토핑 1블럭(11kcal)은 그중 <b>약 3%</b>예요.</div>
+  <p class="f">하루 필요 칼로리 = RER(쉴 때 필요한 기본 칼로리) × 상태별 숫자</p>
   <div class="two2">
    <table><tr><th>체중</th><th>RER</th></tr><tr><td>1kg</td><td>70</td></tr><tr><td>2kg</td><td>117.7</td></tr><tr><td>3kg</td><td>159.6</td></tr><tr><td>4kg</td><td>198.0</td></tr><tr><td>5kg</td><td>234.1</td></tr><tr><td>6kg</td><td>268.4</td></tr><tr><td>7kg</td><td>301.2</td></tr><tr><td>9kg</td><td>363.7</td></tr></table>
-   <table><tr><th>상태</th><th>개</th><th>묘</th></tr><tr><td>중성화 O</td><td>1.6</td><td>1.2</td></tr><tr><td>중성화 X</td><td>1.8</td><td>1.4</td></tr><tr><td>비만 경향</td><td>1.4</td><td>1.0</td></tr><tr><td>비만 확실</td><td>1.0</td><td>0.8</td></tr><tr><td>성장기</td><td>2.0~</td><td>2.0~</td></tr><tr><td>심한 운동</td><td>3.0</td><td>-</td></tr><tr><td>시니어</td><td>-</td><td>0.8</td></tr></table>
+   <table><tr><th>상태</th><th>강아지</th><th>고양이</th></tr><tr><td>중성화 O</td><td>1.6</td><td>1.2</td></tr><tr><td>중성화 X</td><td>1.8</td><td>1.4</td></tr><tr><td>비만 경향</td><td>1.4</td><td>1.0</td></tr><tr><td>비만 확실</td><td>1.0</td><td>0.8</td></tr><tr><td>성장기</td><td>2.0~</td><td>2.0~</td></tr><tr><td>심한 운동</td><td>3.0</td><td>-</td></tr><tr><td>시니어</td><td>-</td><td>0.8</td></tr></table>
   </div>
-  <p>예) 5kg · 중성화한 강아지: 234.1 × 1.6 ≈ 하루 375kcal. 디톡스 한 블럭은 11kcal예요.</p>
- </div>
+ </details>
 </section>
 
 <!-- 16 ROUTINE -->
@@ -959,6 +1065,20 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
   <p style="margin-top:10px">정기구독은 2주~3개월 주기 선택 (그린·퍼플·옐로우·화이트·레드)</p></div></div>
  <div class="tip rv"><span class="it">Tip</span><h3>밥은 자연식으로,<br>야채는 디톡스로</h3><p>식사는 육류가 들어간 알로키친 자연식(밸런스바 라인 · 올인원포크 등)으로, 야채는 디톡스 한 블럭으로 챙겨 주세요. 자연식 7종 체험팩은 첫 구매 7,900원(ID당 1회)이에요.</p>
   <div class="eq"><div><b>자연식</b>매일 먹는 밥</div><span>+</span><div><b>디톡스 한 블럭</b>밥 위에 토핑</div></div></div>
+ <div class="mlr rv">
+  <h3>식사는 어떤 자연식이 맞을까요?</h3>
+  <p class="s">알로키친 자연식 라인 추천표예요 (원본 상세 기준).</p>
+  <div class="mt"><b>지방이 적은 식사</b><table><tr><th></th><th>키드니튜나</th><th>아스타퍼플</th><th>후코그린</th><th>슬림캥거루</th></tr><tr><td>조지방</td><td>5.7%</td><td>8.1%</td><td>9.0%</td><td>9.0%</td></tr><tr><td>조단백</td><td>13.4%</td><td>26.6%</td><td>31.4%</td><td>44.0%</td></tr></table></div>
+  <div class="mt"><b>중단백 · 중지방 식사</b><table><tr><th></th><th>이뮨레드</th><th>홀스콜라겐</th><th>오메가비프</th><th>올인원포크</th></tr><tr><td>조지방</td><td>27%</td><td>27%</td><td>30%</td><td>31%</td></tr><tr><td>조단백</td><td>16%</td><td>18%</td><td>17.2%</td><td>14%</td></tr></table></div>
+  <div class="sit">
+   <div><small>특이단백질을 찾는다면</small>슬림캥거루 · 아스타퍼플</div>
+   <div><small>활동량이 많다면</small>홀스콜라겐 · 올인원포크</div>
+   <div><small>시니어라면</small>후코그린 · 이뮨레드</div>
+   <div><small>저단백 · 저인 식사라면</small>키드니튜나</div>
+   <div class="me"><small>저지방 · 저칼로리</small>디톡스 6가지(옐로우 제외) · 슬림캥거루</div>
+  </div>
+  <p class="s" style="margin-top:10px">조지방·조단백은 최소 함량이에요. 관리 중인 아이라면 수의사와 상담 후 골라 주세요.</p>
+ </div>
  <div class="cp">
   <div class="rv"><small>첫 구매 할인</small><b>5,000원</b><p>회원가입 시 자동 발급 · 7일 이내 사용</p></div>
   <div class="k rv"><small>카카오톡 친구 추가</small><b>3,000원</b><p>마이페이지 › 쿠폰 등록</p></div>
