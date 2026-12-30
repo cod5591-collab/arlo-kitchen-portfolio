@@ -526,9 +526,9 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
 .am2-steps div{text-align:center;font-size:13px;font-weight:800}
 .am2-steps i{display:block;height:58px;border-radius:10px;background:linear-gradient(to top,#5A9E4B var(--h),#EEF4E8 var(--h));margin-bottom:6px}
 .am2-steps small{display:block;font-size:11px;font-weight:600;color:var(--mute)}
-.am2-rule{display:flex;align-items:center;gap:12px;margin-top:12px;background:#EAF3E3;border-radius:14px;padding:12px 14px}
+.am2-rule{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:12px;background:#EAF3E3;border-radius:14px;padding:12px 14px}
 .am2-rule b{font-size:19px;font-weight:900;color:#2F7A3A;white-space:nowrap}
-.am2-rule span{font-size:12.5px;color:var(--sub);line-height:1.5}
+.am2-rule span{font-size:12.5px;color:var(--sub);line-height:1.5;flex:1 1 150px;min-width:0}
 .am2-tb{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
 .am2-tb th{font-size:12px;color:var(--mute);font-weight:700;text-align:center;padding:6px 4px;border-bottom:2px solid var(--ink)}
 .am2-tb td{text-align:center;padding:10px 4px;border-bottom:1px solid var(--line)}
@@ -586,6 +586,7 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
 .mlr .sit small{display:block;font-size:11.5px;color:var(--sub);font-weight:600}
 .mlr .sit .me{grid-column:1/-1;background:#EAF3E3;color:#2F7A3A}
 
+.stp>div{min-width:0}.nut{grid-template-columns:repeat(4,minmax(0,1fr))}.nut div{min-width:0;padding-left:3px;padding-right:3px}@media (max-width:380px){.nut b{font-size:11.5px;letter-spacing:-.04em}}.stp small{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -975,7 +976,7 @@ mark{color:inherit;background:linear-gradient(transparent 58%,var(--lime) 58%,va
  </div>
  <div class="am2-card rv">
   <h3>식사로 줄 때 <span>하루 2끼 기준</span></h3>
-  <div class="am2-rule"><b>한 끼 = 체중(kg)만큼</b><span>5kg 아이라면 한 끼 5블럭,<br>하루 10블럭이에요.</span></div>
+  <div class="am2-rule"><b>한 끼 = 체중(kg)만큼</b><span>5kg 아이라면 한 끼 5블럭, 하루 10블럭이에요.</span></div>
   <table class="am2-tb">
    <tr><th>체중</th><th>한 끼</th><th>하루</th></tr>
    <tr><td>2kg</td><td>2블럭</td><td><b>4</b>블럭</td></tr>
